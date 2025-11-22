@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/gayathrivs/stock_animation_project/media/videos/stock_animation/480p15/partial_movie_files/StockTradingAnimation/1185818338_1373810507_223132457.mp4'
+file 'file:/Users/gayathrivs/stock_animation_project/media/videos/stock_animation/480p15/partial_movie_files/StockTradingAnimation/624642324_1839128356_2142614999.mp4'
+file 'file:/Users/gayathrivs/stock_animation_project/media/videos/stock_animation/480p15/partial_movie_files/StockTradingAnimation/624642324_1608415262_1892571722.mp4'
+file 'file:/Users/gayathrivs/stock_animation_project/media/videos/stock_animation/480p15/partial_movie_files/StockTradingAnimation/624642324_1909182686_1666280314.mp4'
+file 'file:/Users/gayathrivs/stock_animation_project/media/videos/stock_animation/480p15/partial_movie_files/StockTradingAnimation/624642324_1839128356_3327105275.mp4'
+file 'file:/Users/gayathrivs/stock_animation_project/media/videos/stock_animation/480p15/partial_movie_files/StockTradingAnimation/624642324_2127999649_393769736.mp4'
+file 'file:/Users/gayathrivs/stock_animation_project/media/videos/stock_animation/480p15/partial_movie_files/StockTradingAnimation/624642324_2408024828_3337605918.mp4'
+file 'file:/Users/gayathrivs/stock_animation_project/media/videos/stock_animation/480p15/partial_movie_files/StockTradingAnimation/624642324_1533140049_4172442167.mp4'
+file 'file:/Users/gayathrivs/stock_animation_project/media/videos/stock_animation/480p15/partial_movie_files/StockTradingAnimation/624642324_2408024828_654071330.mp4'
